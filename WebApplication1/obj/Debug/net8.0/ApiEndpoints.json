@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "PapaiNoel.Api.Controllers.CartinhasController",
+    "Method": "Post",
+    "RelativePath": "api/Cartinhas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "c",
+        "Type": "PapaiNoel.Domain.Cartinha",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PapaiNoel.Api.Controllers.CartinhasController",
+    "Method": "Get",
+    "RelativePath": "api/Cartinhas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
